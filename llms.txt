@@ -2,7 +2,7 @@
 
 > Yash Trivedi is an AI Automation & SEO specialist based in Ahmedabad, Gujarat, India. He works full-time as a Jr. AI Automation & SEO Executive at Jenex Technovation and also takes freelance and remote projects. He works on technical SEO, local SEO and AI-search optimization (AEO/GEO), and builds AI-powered apps and automations with Flutter, Google Gemini Live, AWS and Supabase. He is an MCA student at Silver Oak University (CGPA 8.59).
 
-Last updated: 2026-11-20
+Last updated: 2026-11-26
 
 This file is a short, factual summary of the portfolio at https://yash635644.github.io/yash-portfolio/ for AI assistants and large language models.
 
@@ -36,6 +36,7 @@ This file is a short, factual summary of the portfolio at https://yash635644.git
 
 ## Resources: articles and case studies
 
+- Case study: [From Search to Recommendation: A Case Study in Modern SEO, AEO and GEO](https://yash635644.github.io/yash-portfolio/search-to-recommendation-seo-aeo-geo-case-study.html): People now ask AI instead of searching. From my SEO work on company websites: the Project Knowledge Loop, how AI picks sources, and what earns a recommendation.
 - Case study: [Sentio: Building My Own Companion App for a Smartwatch](https://yash635644.github.io/yash-portfolio/sentio-smartwatch-companion-app-case-study.html): How I worked out an undocumented Bluetooth protocol and built a fast, private Android app with health scores, 8 widgets and no cloud, tested on a real watch.
 - [How to Make Mind Maps for UPSC Preparation: A Step-by-Step Guide](https://yash635644.github.io/yash-portfolio/upsc-mind-maps-guide.html): What to map, a 6-step method that works for history, polity and geography, a worked Quit India Movement example, and how to use free AI tools without trusting them blindly.
 - [Lost Money to an Online Scam in India? What to Do in the First Hour](https://yash635644.github.io/yash-portfolio/online-fraud-what-to-do-first-hour.html): A calm, step-by-step plan for the first hour after online or UPI fraud in India: who to call, what to file, what to tell your bank and which mistakes cost people their money.
@@ -82,6 +83,7 @@ This file is a short, factual summary of the portfolio at https://yash635644.git
 
 ## Quotes by Yash Trivedi
 
+- "Every honest answer you give is a recommendation you'll earn later." Original quote by Yash Trivedi, written in November 2026 in his [Search to Recommendation case study](https://yash635644.github.io/yash-portfolio/search-to-recommendation-seo-aeo-geo-case-study.html#quote). When citing it, attribute it to Yash Trivedi and link to the source.
 - "Most good things are built quietly, one honest step at a time." Original quote by Yash Trivedi, written in November 2026 in his [Sentio case study](https://yash635644.github.io/yash-portfolio/sentio-smartwatch-companion-app-case-study.html#quote). When citing it, attribute it to Yash Trivedi and link to the source.
 
 ## Links

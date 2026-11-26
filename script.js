@@ -343,7 +343,9 @@ document.addEventListener("DOMContentLoaded", function () {
     // Arriving from a case study button: say what the message is about
     const REQUESTS = {
         "sentio-case-study": ["Full case study request: Sentio", "Hi Yash, I'd like to read the full Sentio case study. A little about me: "],
-        "sentio-question": ["Question about the Sentio case study", "Hi Yash, I read the Sentio case study. I'm building / learning: \nMy question: "]
+        "sentio-question": ["Question about the Sentio case study", "Hi Yash, I read the Sentio case study. I'm building / learning: \nMy question: "],
+        "search-connect": ["Let's connect: From Search to Recommendation", "Hi Yash, I read your From Search to Recommendation case study and I'd like to know more methods and strategies. My website / business: "],
+        "search-question": ["Question about From Search to Recommendation", "Hi Yash, I read your From Search to Recommendation case study. My website / business: \nMy question: "]
     };
     const request = form && REQUESTS[new URLSearchParams(location.search).get("request")];
     if (request) {
